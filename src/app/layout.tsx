@@ -21,12 +21,12 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://usmanzaman.com"),
 
   title: {
-    default: "Usman Zaman | Full-Stack Engineer",
+    default: "Usman Zaman | Front-End Engineer",
     template: "%s | Usman Zaman",
   },
 
   description:
-    "Full-stack web developer focused on building fast, responsive and well-structured web applications with modern UI, clean code and scalable architecture.",
+    "Front-End web developer focused on building fast, responsive and well-structured web applications with modern UI, clean code and scalable architecture.",
 
   applicationName: "Usman Zaman Portfolio",
 
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
 
   keywords: [
     "Usman Zaman",
-    "Full-Stack Engineer",
+    "Front-End Engineer",
     "Frontend Developer",
     "React Developer",
     "Next.js Developer",
@@ -56,10 +56,10 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "Usman Zaman | Full-Stack Engineer",
+    title: "Usman Zaman | Front-End Engineer",
 
     description:
-      "Full-stack engineer building fast, responsive web applications with modern UI, clean code and scalable architecture.",
+      "Front-End engineer building fast, responsive web applications with modern UI, clean code and scalable architecture.",
 
     url: "/",
     siteName: "Usman Zaman",
@@ -71,7 +71,7 @@ export const metadata: Metadata = {
         url: "/images/icons/logo1.png",
         width: 1200,
         height: 630,
-        alt: "Usman Zaman Full-Stack Engineer",
+        alt: "Usman Zaman Front-End Engineer",
       },
     ],
   },
@@ -79,10 +79,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "Usman Zaman | Full-Stack Engineer",
+    title: "Usman Zaman | Front-End Engineer",
 
     description:
-      "Full-stack engineer building fast, responsive web applications with modern UI, clean code and scalable architecture.",
+      "Front-End engineer building fast, responsive web applications with modern UI, clean code and scalable architecture.",
 
     images: ["/images/icons/logo1.png"],
   },
